@@ -1,0 +1,13 @@
+# Frontend
+streamlit
+requests
+
+# Backend
+fastapi
+uvicorn
+httpx
+tenacity
+pydantic
+pydantic-settings
+anthropic
+python-dotenv
